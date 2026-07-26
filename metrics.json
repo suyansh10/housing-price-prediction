@@ -1,0 +1,25 @@
+{
+  "models": {
+    "Linear Regression": {
+      "rmse": 52159.22,
+      "r2": 0.8645
+    },
+    "Ridge": {
+      "rmse": 52159.36,
+      "r2": 0.8645
+    },
+    "Lasso": {
+      "rmse": 52157.29,
+      "r2": 0.8646
+    },
+    "Decision Tree": {
+      "rmse": 73031.07,
+      "r2": 0.7344
+    }
+  },
+  "baseline_rmse": 141733.23,
+  "best_model": "Lasso",
+  "best_rmse": 52157.29,
+  "best_r2": 0.8646,
+  "rmse_reduction_pct": 63.2
+}
